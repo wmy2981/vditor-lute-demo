@@ -1,0 +1,20 @@
+{
+  "name": "vditor-lute-demo-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/copy-vditor.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/copy-vditor.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vditor": "4.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5"
+  }
+}

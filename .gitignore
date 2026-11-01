@@ -1,0 +1,13 @@
+# 构建产物 / 依赖
+node_modules/
+frontend/dist/
+frontend/public/vditor/
+backend/demo-server.exe
+backend/data/
+*.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
